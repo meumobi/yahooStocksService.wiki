@@ -1,6 +1,6 @@
 # Fetching quote
 
-## failed to open stream: HTTP request failed! HTTP/1.0 400 Bad Request
+## HTTP/1.0 400 Bad Request
 
 ```bash
 [2016-03-15 16:19:48] Service.INFO: making request to:  {"url":"https://query.yahooapis.com/v1/public/yql?q=select+%2A+from+yahoo.finance.quotes+where+symbol+in+%28%27CIEL3.SA%27%29&format=json&env=http%3A%2F%2Fdatatables.org%2Falltables.env"} []
