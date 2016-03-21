@@ -1,3 +1,27 @@
+# Config yahoo API
+/config/settings/stocks.php
+```php
+define('YAHOO_YQL_API_URL', 'https://query.yahooapis.com/v1/public/yql');
+define('YAHOO_CSV_API_URL', 'http://download.finance.yahoo.com/d/quotes.csv');
+define('YAHOO_API', 'CSV');	
+````
+
+Set `YAHOO_API` to YQL if want to use Yahoo Query Language interface.
+
+# Update log mode
+/config/bootstrap
+
+
+```php
+	case "prod":
+	default:
+		ini_set('display_errors', 'Off');
+		$logLevel = Logger::ERROR; 
+		break;
+```
+
+Set Logger::DEBUG and display_errors to 'On' for debug.
+
 # Fetching quote
 
 ## HTTP/1.0 400 Bad Request
