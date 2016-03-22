@@ -2,6 +2,8 @@ Welcome to the yahooStocksService wiki!
 
 # Yahoo API CSV 
 
+`http://download.finance.yahoo.com/d/quotes.csv?s=CIEL3.SA&f=sl1xp2c1hgmvc4d1t1`
+
 ```javascript
 {{quotes.Symbol}}, s
 {{quotes.LastTradePriceOnly}}, l1
